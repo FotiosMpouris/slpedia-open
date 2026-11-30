@@ -1,7 +1,7 @@
 {
   "title": "SLP'edia",
   "tagline": "A free, open directory of the tools, technology and research shaping the future of speech-language pathology.",
-  "lastChecked": "2026-11-23",
+  "lastChecked": "2026-11-30",
   "filters": [
     {
       "key": "all",
@@ -1670,6 +1670,38 @@
       "summary": "A pre-registered umbrella review (PROSPERO CRD42022343166) of 23 systematic reviews of randomized controlled trials covering interventions SLPs report using with autistic children and youth, turned into summary tables and quick reference guides. Seven approaches (caregiver-delivered, joint attention, technology-assisted caregiver-delivered, play-based, pragmatic, social pragmatic, social skills) all had consistent evidence for at least one positive outcome, as did four of six manualized programs (ESDM, JASPER, PEERS, Social Stories). Where effects were consistent across multiple RCTs: caregiver-delivered interventions improved cognition but not expressive language or non-spoken communication; joint attention approaches improved social communication and joint attention; technology-assisted caregiver-mediated approaches improved emotion recognition but not language or social communication; ESDM improved cognition and overall language but not social communication; JASPER improved engagement; PRT did not improve social communication. The authors say differences in outcome measures and evidence quality mean relative efficacy cannot be ranked, and the guide is meant to be used alongside clinical experience and family preferences. Open access (CC BY).",
       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13774603/",
       "people": "Lauren Denusik, Lauren Choi, Amanda Binns, Alison Rushton, Janis Oram (Western University; University of Toronto)"
+    },
+    {
+      "id": 114,
+      "title": "Proloquo: AssistiveWare's next-generation AAC app, paired with Proloquo Coach for families",
+      "filters": [
+        "Tools",
+        "Autism & kids"
+      ],
+      "filterKeys": [
+        "tools",
+        "autism"
+      ],
+      "region": "International (AssistiveWare, Netherlands), iPad and iPhone",
+      "summary": "Subscription AAC app for iPad and iPhone from the makers of Proloquo2Go, first released in 2022 as their next-generation app. AssistiveWare says it is based on years of research and data from over 10,000 AAC users and is designed for all ages, from toddlers to adults. One-tap access to the most used words plus word search; Focus Mode, which uses light and motion to draw attention to key words without hiding or deleting any vocabulary; Thinking Space (iPad only) for making choices, brainstorming, building lists and visual schedules, even with the earliest communicators; Related Words; a full keyboard with word prediction for literacy; over 60 free adult and children's voices, including Acapela Neural Voices, Apple voices and Personal Voice; and alternative access options. The companion app Proloquo Coach, free with a Proloquo plan, gives families and educators step-by-step learning and practice chapters and in-app support from AAC experts. One subscription can be shared with teachers, SLPs and family across devices at no extra cost. US price $9.99 a month or $99.99 a year after a one-month free trial; per-student school licences. App Store: v5.9 (Nov 9 2026: new Letters and Numbers folder layouts, Clever sign-on for schools), 151 US ratings (3.9); the listing names English as the only language.",
+      "url": "https://www.assistiveware.com/products/proloquo",
+      "people": "AssistiveWare"
+    },
+    {
+      "id": 115,
+      "title": "Multilingual homes and social communication in minimally speaking autistic children: India and the US (Suswaram, Gross, Huang & Jenkins, 2025)",
+      "filters": [
+        "Research",
+        "Autism & kids"
+      ],
+      "filterKeys": [
+        "research",
+        "autism"
+      ],
+      "region": "India and United States (UNC Chapel Hill, UMass Amherst), Bilingual Research Journal",
+      "summary": "Parents of 70 minimally speaking autistic children aged 4 to 12 (35 in India, 35 in the US; children using 30 or fewer functional spoken words) completed four parent-report measures (SCQ, SRS-2, Vineland-3 and the Communication Matrix). All parents in India spoke at least two languages; 62.9% of US parents were monolingual. Children whose parents spoke more languages had fewer social communication challenges on the SRS-2, and the link held after accounting for cultural orientation, country, child age and family socioeconomic status; the SCQ showed no association. On the Communication Matrix the link depended on cultural orientation (seen when parents held more individualistic values, not more collectivistic ones), and on the Vineland-3 it depended on country of residence. The authors say this should reassure families and clinicians worried about keeping more than one language at home for a minimally speaking child, and say the findings could support including these children in bilingual education, from which children with developmental disabilities are often excluded. Cross-sectional secondary analysis of parent-report data; English-speaking families only, so rural Indian families were under-represented. Published online Dec 17 2025; free author manuscript in PMC.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13802571/",
+      "people": "Suma Suswaram (UNC Chapel Hill), Megan Gross (UMass Amherst), Shirley Huang (National Center for Special Education Research), Kimberly Jenkins (UNC Chapel Hill)"
     }
   ]
 }

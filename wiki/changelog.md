@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-11-30: Weekly refresh (+2 cards)
+
+- Directory updated to **100 cards**, sources last checked 2026-11-30.
+- Tools: Proloquo (AssistiveWare's next-generation AAC app for iPad and iPhone, with Proloquo Coach for families).
+- Research: Suswaram et al. 2025 (multilingual parents and social communication in minimally speaking autistic children in India and the US).
+
 ## 2026-11-23: Weekly refresh (+1 card, 1 updated)
 
 - Directory updated to **98 cards**, sources last checked 2026-11-23.
