@@ -1,7 +1,7 @@
 {
   "title": "SLP'edia",
   "tagline": "A free, open directory of the tools, technology and research shaping the future of speech-language pathology.",
-  "lastChecked": "2026-11-30",
+  "lastChecked": "2026-12-07",
   "filters": [
     {
       "key": "all",
@@ -1702,6 +1702,22 @@
       "summary": "Parents of 70 minimally speaking autistic children aged 4 to 12 (35 in India, 35 in the US; children using 30 or fewer functional spoken words) completed four parent-report measures (SCQ, SRS-2, Vineland-3 and the Communication Matrix). All parents in India spoke at least two languages; 62.9% of US parents were monolingual. Children whose parents spoke more languages had fewer social communication challenges on the SRS-2, and the link held after accounting for cultural orientation, country, child age and family socioeconomic status; the SCQ showed no association. On the Communication Matrix the link depended on cultural orientation (seen when parents held more individualistic values, not more collectivistic ones), and on the Vineland-3 it depended on country of residence. The authors say this should reassure families and clinicians worried about keeping more than one language at home for a minimally speaking child, and say the findings could support including these children in bilingual education, from which children with developmental disabilities are often excluded. Cross-sectional secondary analysis of parent-report data; English-speaking families only, so rural Indian families were under-represented. Published online Dec 17 2025; free author manuscript in PMC.",
       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13802571/",
       "people": "Suma Suswaram (UNC Chapel Hill), Megan Gross (UMass Amherst), Shirley Huang (National Center for Special Education Research), Kimberly Jenkins (UNC Chapel Hill)"
+    },
+    {
+      "id": 116,
+      "title": "Color photos vs picture symbols in high-tech AAC: self-determined play in six autistic children (Holyfield et al., AJSLP 2026)",
+      "filters": [
+        "Research",
+        "Autism & kids"
+      ],
+      "filterKeys": [
+        "research",
+        "autism"
+      ],
+      "region": "United States (University of Arkansas, Auburn, Ball State, Penn State, Nationwide Children's Hospital), American Journal of Speech-Language Pathology",
+      "summary": "A single-case experimental design study with six autistic children who were emerging symbolic communicators. It tested a high-tech AAC intervention and compared two symbol options, color photos and isolated picture symbols, for how often children made play directives (telling a partner what to do) to exercise choice. All six children showed more self-determined action, through directives during play, when they had access to high-tech AAC. Comparing the two, color photos supported more expression than isolated picture symbols. The authors conclude that clinicians should use high-tech AAC to promote self-determination in children like these and should think carefully about symbol representation, since color photos may support self-determination more readily than traditional isolated picture symbols. Small sample (n = 6); summary based on the PubMed abstract, because the publisher page blocks automated access. Published online Dec 4 2026.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43138431/",
+      "people": "Christine Holyfield, Sheida K. Raley, Lauramarie Pope, Elizabeth Lorah, Jamie B. Boster, Nicolette Sammarco Caldwell, Jessica Caron, Karaline Kerzie"
     }
   ]
 }

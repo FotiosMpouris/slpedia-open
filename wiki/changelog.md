@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-07: Weekly refresh (+1 card)
+
+- Directory updated to **101 cards**, sources last checked 2026-12-07.
+- Research: Holyfield et al., American Journal of Speech-Language Pathology 2026 (color photos vs picture symbols in high-tech AAC for self-determined play, six autistic children).
+
 ## 2026-11-30: Weekly refresh (+2 cards)
 
 - Directory updated to **100 cards**, sources last checked 2026-11-30.
