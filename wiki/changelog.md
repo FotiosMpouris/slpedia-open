@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-12-14: Weekly refresh (+2 cards, 3 card updates)
+
+- Directory updated to **103 cards**, sources last checked 2026-12-14.
+- Research: Latrèche et al., Autism & Developmental Language Impairments 2026 (receptive vs expressive language profiles in 318 young autistic children, Geneva Autism Cohort).
+- Research: Popčević, Šimleša & Ivšac Pavliša, Research in Developmental Disabilities 2026 (AAC for children in Croatian hospitals: 155 health professionals, 92 parents).
+- Updated: TouchChat HD and LAMP Words for Life (PRC-Saltillo app update 2026.4: AI Sentence Predict, ElevenLabs voices, new language variants, iShare retirement date); Predictable (Dialogue AAC's final update shipped December 2, 2026).
+
 ## 2026-12-07: Weekly refresh (+1 card)
 
 - Directory updated to **101 cards**, sources last checked 2026-12-07.

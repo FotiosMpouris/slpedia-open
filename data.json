@@ -1,7 +1,7 @@
 {
   "title": "SLP'edia",
   "tagline": "A free, open directory of the tools, technology and research shaping the future of speech-language pathology.",
-  "lastChecked": "2026-12-07",
+  "lastChecked": "2026-12-14",
   "filters": [
     {
       "key": "all",
@@ -675,7 +675,7 @@
         "Broader SLP"
       ],
       "region": "United States (used internationally)",
-      "summary": "Full-featured iOS/Mac AAC app from PRC-Saltillo for people who have difficulty using natural speech (autism, Down syndrome, ALS, aphasia, and related). Customizable vocabularies; WordPower available bundled or separately; touch, scanning, and head-tracking access options. October 2026 update (2026.3): optional communicator-controlled AI Learning Mode and Personas for AI Message Edit (iOS 26, select hardware), a modern Minspeak symbol set, updated Acapela voices and an in-app feedback centre; VocaliD voices were removed.",
+      "summary": "Full-featured iOS/Mac AAC app from PRC-Saltillo for people who have difficulty using natural speech (autism, Down syndrome, ALS, aphasia, and related). Customizable vocabularies; WordPower available bundled or separately; touch, scanning, and head-tracking access options. October 2026 update (2026.3): optional communicator-controlled AI Learning Mode and Personas for AI Message Edit (iOS 26, select hardware), a modern Minspeak symbol set, updated Acapela voices and an in-app feedback centre; VocaliD voices were removed. December 2026 update (2026.4): optional AI Sentence Predict, which offers to finish a sentence after three words based on what the communicator often says (communicator-controlled, iOS 26 on select hardware), ElevenLabs voice integration, new vocabulary language variants and Acapela voice updates. A free TouchChat Discover app gives a 30-day trial of the full app and keeps WordPower96 English and Spanish lite boards after the trial. PRC-Saltillo is retiring its iShare cloud file storage on December 1, 2027; the app's built-in automatic backups of customized files take its place.",
       "url": "https://touchchatapp.com/touchchat-hd-aac",
       "people": "PRC-Saltillo",
       "filterKeys": [
@@ -692,7 +692,7 @@
         "Autism & kids"
       ],
       "region": "United States (used internationally)",
-      "summary": "Robust AAC vocabulary app built around Language Acquisition through Motor Planning (LAMP): consistent motor plans for words so language can grow without relearning paths. Especially common with autistic and other developmental communicators; iOS and PRC-Saltillo devices. October 2026 update (app 2026.3): a new \"LAMP Words for Life: Visual Impairment\" vocabulary for blind and low-vision users keeps the motor plans and adds high-contrast symbols and layout changes; a tactile KeyGuide is coming.",
+      "summary": "Robust AAC vocabulary app built around Language Acquisition through Motor Planning (LAMP): consistent motor plans for words so language can grow without relearning paths. Especially common with autistic and other developmental communicators; iOS and PRC-Saltillo devices. October 2026 update (app 2026.3): a new \"LAMP Words for Life: Visual Impairment\" vocabulary for blind and low-vision users keeps the motor plans and adds high-contrast symbols and layout changes; a tactile KeyGuide is coming. December 2026 update (2026.4): optional AI Sentence Predict (communicator-controlled, iOS 26 on select hardware), ElevenLabs voice integration, Vocab Builder and speech display bar improvements, and new France French LAMP Words for Life 1-Hit and Full vocabulary files; all French files now use Modern Minspeak symbols. iShare cloud file storage retires December 1, 2027, replaced by built-in automatic backups.",
       "url": "https://lampwflapp.com/",
       "people": "PRC-Saltillo; Center for AAC & Autism (LAMP approach)",
       "filterKeys": [
@@ -1108,7 +1108,7 @@
         "broader"
       ],
       "region": "United Kingdom, Therapy Box (now part of PRC-Saltillo's app family)",
-      "summary": "Text-first AAC with word prediction, phrase banking, multi-language support, and flexible access (touch, scanning, switch). Strong pathway for literate and acquired-communication users. Fills a gap if the desk is heavy on symbol AAC. Update (Nov 2026): PRC-Saltillo now makes Predictable its main text-based AAC app for iOS. It is coming to its fundable Via devices in the U.S. and Canada alongside LAMP Words for Life, TouchChat and Unity, and it replaces Dialogue AAC, which is retiring (final update 2026.4 expected December 2026, removal from the App Store in spring 2027). Current Dialogue users are offered a no-cost move to Predictable, with message banking transferable.",
+      "summary": "Text-first AAC with word prediction, phrase banking, multi-language support, and flexible access (touch, scanning, switch). Strong pathway for literate and acquired-communication users. Fills a gap if the desk is heavy on symbol AAC. Update (Nov 2026): PRC-Saltillo now makes Predictable its main text-based AAC app for iOS. It is coming to its fundable Via devices in the U.S. and Canada alongside LAMP Words for Life, TouchChat and Unity, and it replaces Dialogue AAC, which is retiring (final update 2026.4 released December 2, 2026, with in-app steps to switch, removal from the App Store in spring 2027). Current Dialogue users are offered a no-cost move to Predictable, with message banking transferable.",
       "url": "https://www.therapybox.co.uk/predictable-english",
       "people": "",
       "id": 79
@@ -1718,6 +1718,40 @@
       "summary": "A single-case experimental design study with six autistic children who were emerging symbolic communicators. It tested a high-tech AAC intervention and compared two symbol options, color photos and isolated picture symbols, for how often children made play directives (telling a partner what to do) to exercise choice. All six children showed more self-determined action, through directives during play, when they had access to high-tech AAC. Comparing the two, color photos supported more expression than isolated picture symbols. The authors conclude that clinicians should use high-tech AAC to promote self-determination in children like these and should think carefully about symbol representation, since color photos may support self-determination more readily than traditional isolated picture symbols. Small sample (n = 6); summary based on the PubMed abstract, because the publisher page blocks automated access. Published online Dec 4 2026.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43138431/",
       "people": "Christine Holyfield, Sheida K. Raley, Lauramarie Pope, Elizabeth Lorah, Jamie B. Boster, Nicolette Sammarco Caldwell, Jessica Caron, Karaline Kerzie"
+    },
+    {
+      "id": 117,
+      "title": "Receptive vs expressive language profiles in 318 young autistic children followed over time (Latrèche et al., Geneva Autism Cohort, 2026)",
+      "filters": [
+        "Research",
+        "Autism & kids"
+      ],
+      "filterKeys": [
+        "research",
+        "autism"
+      ],
+      "region": "Switzerland (Autism Brain and Behavior Lab, University of Geneva; Fondation Pôle Autisme), Autism & Developmental Language Impairments (open access)",
+      "summary": "A longitudinal study of 318 autistic children and 108 typically developing children aged 1.2 to 5.8 years (1,468 assessments in total, Mullen Scales of Early Learning). Children were grouped by the balance between understanding (receptive) and speaking (expressive) language. About 30 to 35% of autistic children showed an expressive advantage at 18 to 36 months, falling to about 12% by 48 to 54 months, while balanced and receptive-advantage profiles became more common with age. The expressive-advantage profile was less stable, often shifted toward a balanced profile, and was linked to slower verbal and nonverbal gains, greater autism severity, and more stereotyped and echolalic language. Children who kept an expressive advantage were more often girls and had weaker adaptive communication. Practical point from the authors: once overall language level is known, look at receptive and expressive scores separately, because relatively stronger speech can mask comprehension difficulties, and monitor both over time. The authors call these profiles preliminary developmental patterns, not diagnostic markers, and note that language was measured with a single developmental test.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13852549/",
+      "people": "Kenza Latrèche, Michel Godel, Florian Journal, Nada Kojovic, Marie Schaer"
+    },
+    {
+      "id": 118,
+      "title": "AAC for children in hospital: what 155 health professionals and 92 parents in Croatia report (Popčević, Šimleša & Ivšac Pavliša, 2026)",
+      "filters": [
+        "Research",
+        "Autism & kids",
+        "Broader SLP"
+      ],
+      "filterKeys": [
+        "research",
+        "autism",
+        "broader"
+      ],
+      "region": "Croatia (University of Zagreb Faculty of Education and Rehabilitation Sciences), Research in Developmental Disabilities",
+      "summary": "A mixed-methods study of how hospital staff communicate with children who have complex communication needs. Surveys came from 155 healthcare professionals and 92 parents or caregivers, plus five focus groups (41 people). Most professionals had regular contact with these children, yet only 9.7% felt well acquainted with AAC and half had never used any AAC method. Barriers they named were lack of knowledge (58.7%), time (29.7%) and staffing (22.6%). Parents rated clinicians' empathy and collaboration generally well but saw uneven clarity of information and little AAC available on the ward. Focus groups described trouble building cooperation, especially with autistic children, heavy reliance on spoken explanations, and equity gaps for multilingual and minority families, alongside strong willingness to train. The authors call for structured staff training, routine access to AAC tools on paediatric wards and hospital policies for family-centred communication. Useful backing for families and SLPs who want a child's AAC system used during hospital care. Summary based on the PubMed abstract. Published online Dec 8 2026.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43153963/",
+      "people": "Klara Popčević, Sanja Šimleša, Jasmina Ivšac Pavliša"
     }
   ]
 }
